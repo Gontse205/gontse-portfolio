@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remuneration Calculator</title>
+  <meta name="description" content="Employee remuneration calculator for HR portfolio." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero-panel">
+      <div>
+        <p class="eyebrow">HR Tool • Remuneration Calculator</p>
+        <h1>Employee Remuneration Calculator</h1>
+        <p class="hero-copy">A professional HR portfolio app for calculating salary composition, net pay, annual totals, and remuneration ratios.</p>
+      </div>
+      <div class="hero-card">
+        <p class="hero-card-title">Employee</p>
+        <p class="hero-card-name">Lerato Makhanya</p>
+        <p class="hero-card-role">HR Coordinator</p>
+      </div>
+    </header>
+
+    <main class="grid-layout">
+      <section class="panel form-panel">
+        <div class="panel-header">
+          <span class="badge">Input</span>
+          <h2>Salary details</h2>
+        </div>
+
+        <form id="calculatorForm" class="form-grid" novalidate>
+          <label>
+            Basic salary
+            <input id="basicSalary" type="number" min="0" step="0.01" placeholder="20000" required>
+          </label>
+          <label>
+            Housing allowance
+            <input id="housingAllowance" type="number" min="0" step="0.01" placeholder="5000">
+          </label>
+          <label>
+            Transport allowance
+            <input id="transportAllowance" type="number" min="0" step="0.01" placeholder="2000">
+          </label>
+          <label>
+            Other allowances
+            <input id="otherAllowance" type="number" min="0" step="0.01" placeholder="1500">
+          </label>
+          <label>
+            Bonus
+            <input id="bonus" type="number" min="0" step="0.01" placeholder="2000">
+          </label>
+          <label>
+            Overtime
+            <input id="overtime" type="number" min="0" step="0.01" placeholder="800">
+          </label>
+          <label>
+            Deductions
+            <input id="deductions" type="number" min="0" step="0.01" placeholder="1200">
+          </label>
+
+          <div class="form-actions">
+            <button type="button" id="resetButton" class="button button-secondary">Reset</button>
+            <button type="submit" class="button button-primary">Calculate</button>
+          </div>
+        </form>
+
+        <div id="validationMessage" class="validation-message" aria-live="polite"></div>
+      </section>
+
+      <section class="panel results-panel">
+        <div class="panel-header">
+          <span class="badge">Results</span>
+          <h2>Remuneration summary</h2>
+        </div>
+
+        <div class="results-grid">
+          <div class="result-card">
+            <span>Gross remuneration</span>
+            <strong id="grossRemuneration">R 0.00</strong>
+          </div>
+          <div class="result-card">
+            <span>Total deductions</span>
+            <strong id="totalDeductions">R 0.00</strong>
+          </div>
+          <div class="result-card">
+            <span>Net remuneration</span>
+            <strong id="netRemuneration">R 0.00</strong>
+          </div>
+          <div class="result-card">
+            <span>Annual net remuneration</span>
+            <strong id="annualRemuneration">R 0.00</strong>
+          </div>
+        </div>
+
+        <div class="chart-shell">
+          <div class="chart-header">
+            <p>Remuneration composition</p>
+            <span>Percent of gross</span>
+          </div>
+          <div id="breakdownChart" class="breakdown-chart"></div>
+        </div>
+      </section>
+
+      <section class="panel info-panel">
+        <div class="panel-header">
+          <span class="badge">HR concepts</span>
+          <h2>What each item means</h2>
+        </div>
+        <div class="info-grid">
+          <article>
+            <h3>Basic pay</h3>
+            <p>The fixed monthly salary the employee receives before any additions or deductions.</p>
+          </article>
+          <article>
+            <h3>Variable pay</h3>
+            <p>Bonus and overtime pay that change from month to month based on performance or extra work.</p>
+          </article>
+          <article>
+            <h3>Allowances</h3>
+            <p>Additional monthly payments such as housing, transport, or other role-related support.</p>
+          </article>
+          <article>
+            <h3>Benefits</h3>
+            <p>Non-cash and cash allowances that support the employee beyond basic salary, improving pay competitiveness.</p>
+          </article>
+          <article>
+            <h3>Deductions</h3>
+            <p>Amounts subtracted from pay, for example illustrative contributions, advances, or other agreed reductions.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
