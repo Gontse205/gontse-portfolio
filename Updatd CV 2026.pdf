@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gontse Mokondo CV</title>
+    <style>
+      :root { color-scheme: light; }
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #f5f5f2, #ecebe7);
+        color: #111827;
+        padding: 32px;
+      }
+      .card {
+        max-width: 860px;
+        margin: 0 auto;
+        background: rgba(255, 255, 255, 0.95);
+        border: 1px solid rgba(15, 23, 42, 0.12);
+        border-radius: 24px;
+        padding: 32px;
+        box-shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+      }
+      h1, h2 { margin-bottom: 8px; color: #0f172a; }
+      p, li { line-height: 1.6; color: #334155; }
+      .pill { display: inline-block; margin: 4px 6px 0 0; padding: 6px 10px; border-radius: 999px; background: rgba(14, 165, 233, 0.14); color: #0f766e; font-size: 0.88rem; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Gontse Mokondo</h1>
+      <p>Psychology and Human Resource Management Student • Full Stack Developer • Administrative & Customer Support Professional</p>
+      <p>South Africa • Remote-ready • Available for technical, people-focused, and administrative roles</p>
+
+      <h2>Profile</h2>
+      <p>I am a motivated and adaptable professional who combines people-focused skills with technical problem-solving. My background spans psychology, human resource management, full stack development, administration, and customer support.</p>
+
+      <h2>Skills</h2>
+      <p>
+        <span class="pill">Customer Support</span>
+        <span class="pill">HR Administration</span>
+        <span class="pill">Communication</span>
+        <span class="pill">HTML</span>
+        <span class="pill">CSS</span>
+        <span class="pill">JavaScript</span>
+        <span class="pill">React</span>
+        <span class="pill">Git</span>
+        <span class="pill">Microsoft Office</span>
+      </p>
+
+      <h2>Education</h2>
+      <ul>
+        <li>Bachelor of Psychology and Human Resource Management</li>
+        <li>Certified Full Stack Developer — FNB App Academy</li>
+      </ul>
+
+      <h2>Experience Highlights</h2>
+      <ul>
+        <li>Administrative and customer support experience with strong attention to detail</li>
+        <li>Experience building web projects and working with modern development tools</li>
+        <li>Ability to support teams, communicate clearly, and handle sensitive information professionally</li>
+      </ul>
+    </div>
+  </body>
+</html>
